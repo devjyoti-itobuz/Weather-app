@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Weather App</title>
+    <script type="module" src="./js/main.js"></script>
+  </head>
+  <body>
+    <div class="container mt-5">
+      <h2 class="text-center mb-4">🌤 Weather App</h2>
+      <div class="mb-3">
+        <input
+          type="text"
+          id="cityInput"
+          class="form-control"
+          placeholder="Enter city (e.g., London)"
+        />
+      </div>
+      <button class="btn btn-primary mb-4" id="getWeatherBtn">
+        Get Weather
+      </button>
+
+      <!-- <button class="btn btn-secondary mb-4" id="showCachedBtn">
+        Show Cached Cities
+      </button> -->
+
+      <div id="weatherResult" class="card p-4 d-none">
+        <h4 id="locationName"></h4>
+        <p><strong>Temperature:</strong> <span id="temperature"></span>°C</p>
+        <p><strong>Feels Like:</strong> <span id="feelsLike"></span>°C</p>
+        <p><strong>Humidity:</strong> <span id="humidity"></span>%</p>
+        <p class="text-muted">
+          <small>Last updated: <span id="lastUpdated"></span></small>
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
